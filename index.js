@@ -679,45 +679,7 @@
 //     }
 // });
 
-// // 5. NEW ROUTE TO VERIFY THE OTP
-// app.post('/api/verify-otp', (req, res) => {
-//     const { phoneNumber, otp } = req.body;
 
-//     // Get the stored OTP data
-//     const storedData = otpStorage[phoneNumber];
-
-//     if (!storedData) {
-//         return res.status(400).json({ success: false, message: 'OTP not found. Please resend.' });
-//     }
-
-//     // Check if OTP is expired (e.g., 5 minutes)
-//     const fiveMinutes = 5 * 60 * 1000;
-//     if (Date.now() - storedData.timestamp > fiveMinutes) {
-//         delete otpStorage[phoneNumber];
-//         return res.status(400).json({ success: false, message: 'OTP expired. Please resend.' });
-//     }
-
-//     // Check if the stored OTP matches the one from the user
-//     if (storedData.otp === otp) {
-
-//         // OTP is correct!
-//         delete otpStorage[phoneNumber]; // Remove OTP after use
-
-//         // Create the user object for the front-end
-//         const user = {
-//             id: Math.random().toString(36).substr(2, 9),
-//             phone: phoneNumber,
-//             type: tempUserType // We get this from the front-end
-//         };
-
-//         // Send back success and the new user object
-//         res.json({ success: true, user: user });
-
-//     } else {
-//         // OTP is wrong
-//         res.status(400).json({ success: false, message: 'Invalid OTP' });
-//     }
-// });
 
 
 
