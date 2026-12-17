@@ -645,39 +645,7 @@
 // // --- ⬇️ ADD THESE NEW API ROUTES ⬇️ ---
 // // ---
 
-// // 4. NEW ROUTE TO SEND THE OTP
-// app.post('/api/send-otp', async (req, res) => {
-//     const { phoneNumber } = req.body;
 
-//     // Add your country code (e.g., +91 for India)
-//     const formattedPhoneNumber = `+91${phoneNumber}`; 
-//     const otp = Math.floor(100000 + Math.random() * 900000).toString();
-
-//     try {
-//         // --- THIS SENDS THE REAL SMS ---
-//         // (It costs a small amount of money)
-
-//         // await client.messages.create({
-//         //     body: `Your FastMech OTP is: ${otp}`,
-//         //     from: twilioPhoneNumber,
-//         //     to: formattedPhoneNumber
-//         // });
-
-//         // --- FOR TESTING (FREE) ---
-//         // This will print the OTP in your terminal instead of sending it
-//         console.log(`OTP for ${formattedPhoneNumber} is: ${otp}`);
-//         // --------------------------
-
-//         // Store the OTP for 5 minutes
-//         otpStorage[phoneNumber] = { otp: otp, timestamp: Date.now() };
-
-//         res.json({ success: true, message: 'OTP sent!' });
-
-//     } catch (error) {
-//         console.error("Error sending OTP:", error);
-//         res.status(500).json({ success: false, message: 'Failed to send OTP' });
-//     }
-// });
 
 
 
