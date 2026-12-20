@@ -636,10 +636,6 @@
 // // (A real app would store this in a database with an expiry time)
 // let otpStorage = {};
 
-// // Reuse the existing `app` instance declared earlier instead of redeclaring it here.
-// // The middleware (app.use) and Mongoose connection are already configured above.
-// // ... (all your app.use() lines) ...
-// // ... (your Mongoose connection and Schema) ...
 
 
 
