@@ -634,17 +634,6 @@
 
 // // --- 3. ADD A SIMPLE STORAGE FOR OTPS ---
 // // (A real app would store this in a database with an expiry time)
-// let otpStorage = {};
-
-
-
-
-
-
-
-
-
-
 
 
 const express = require('express');
