@@ -632,8 +632,6 @@
 // const twilioPhoneNumber = 'YOUR_TWILIO_PHONE_NUMBER';
 // const client = twilio(accountSid, authToken);
 
-// // --- 3. ADD A SIMPLE STORAGE FOR OTPS ---
-// // (A real app would store this in a database with an expiry time)
 
 
 const express = require('express');
